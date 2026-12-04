@@ -43,5 +43,17 @@ Learned basic Arduino programming, digital output control, and LED interfacing.
 ## Author
 ECE Student | Embedded Systems Learner
 
+## Simulation Output
+
+![LED Blink Output](led_blink_output.png)
+
+## Project Status
+
+Completed successfully.
+
+## Author
+
+Dhanushpriya
+ECE Student | Embedded Systems Enthusiast
 
 
